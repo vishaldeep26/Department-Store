@@ -46,7 +46,7 @@ The inventory management system is built using the following technologies:
 
 1. Clone the repository to your local machine.
    ```
-   git clone https://github.com/gem-gurjotsingh/DepartmentalStoreCrud.git
+   git clone https://github.com/vishaldeep26/Department-Store.git
    ```
 2. Import the project into your preferred IDE (such as Eclipse or IntelliJ) as a Maven project.
 3. Update the `application.properties` file in the `src/main/resources` directory with your MySQL database configuration.
